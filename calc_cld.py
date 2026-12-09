@@ -54,8 +54,6 @@ if __name__ == "__main__":
 
         # Saving Raw data.
         with open(CLD_PATH / f"CLD-{file.stem}.txt", "w") as f:
-            f.write(str(file))
-            f.write('\n')
             f.write(str(hardness_actual))
             f.write('\n')
             f.write("Mean IHM: " + str(hardness_actual.mean()))
@@ -65,8 +63,6 @@ if __name__ == "__main__":
             f.write("Hardness Maximum:" + str(hardness_actual.max()))
 
         with open(CLD_PATH / f"CLD_adj-{file.stem}.txt", "w") as f:
-            f.write(str(file))
-            f.write('\n')
             f.write(str(hardness_actual))
             f.write('\n')
             f.write("Mean IHM: " + str(hardness_predicted.mean()))

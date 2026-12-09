@@ -12,7 +12,7 @@ if __name__ == "__main__":
     SEED = 5
     DATASET_PATH = './db/datasets/'
     IMG_PATH = './db/datasets/img/'
-    CLUSTER_STD = (0.2, 0.3, 0.5, 0.8, 1.0)
+    CLUSTER_STD = (0.2, 0.3, 0.5, 0.6, 0.7, 0.8, 1.0)
 
     for cstd in CLUSTER_STD:
         db_name = f'DB-{cstd}'
